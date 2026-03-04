@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>tg. — About</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comic+Neue:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* ── ABOUT HERO ── */
+    .about-hero {
+      padding: 140px 40px 80px;
+    }
+
+    .about-hero-grid {
+      display: grid;
+      grid-template-columns: 420px 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    .about-photo img {
+      width: 100%;
+      max-width: 420px;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: 16px;
+      display: block;
+    }
+
+    .about-bio .eyebrow {
+      margin-bottom: 16px;
+    }
+
+    .about-bio .hero-title {
+      margin-bottom: 28px;
+      font-size: clamp(36px, 5vw, 64px);
+    }
+
+    .about-paragraphs {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .about-paragraphs p {
+      color: var(--text-muted);
+      font-weight: 300;
+      font-size: 16px;
+      line-height: 1.8;
+      margin: 0;
+    }
+
+    .about-paragraphs strong {
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      padding: 60px 40px 40px;
+      border-top: 1px solid #1e1e1e;
+      background: var(--bg);
+      overflow: hidden;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      width: 100%;
+      gap: 20px;
+    }
+
+    .footer-col {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .footer-left  { align-items: flex-start; }
+    .footer-right { align-items: flex-end; }
+    .footer-center { text-align: center; }
+
+    .footer-link {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 300;
+      font-family: var(--sans);
+      transition: color 0.2s ease;
+    }
+
+    .footer-link:hover { color: var(--text); }
+
+    .footer-name {
+      font-family: var(--serif);
+      font-size: clamp(80px, 14vw, 220px);
+      font-weight: 400;
+      line-height: 0.85;
+      color: var(--text);
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+      margin: 0;
+    }
+
+    .footer-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .about-hero-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+      .about-photo img { max-width: 100%; }
+    }
+
+    @media (max-width: 768px) {
+      .about-hero { padding: 100px 20px 60px; }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        justify-items: center;
+      }
+      .footer-left,
+      .footer-right { display: none; }
+      .footer-name { white-space: normal; text-align: center; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="custom-cursor" id="cursor"></div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <a href="index.html" class="logo">
+            <img src="CAT.jpg" alt="tg" width="40" height="40"
+                style="border-radius:50%; object-fit:cover; display:block;">
+        </a>
+    <ul class="nav-links">
+      <li><a href="index.html#work">Work</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="UIUX Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">☽</button>
+    </div>
+  </nav>
+
+  <!-- HERO BIO -->
+  <section class="about-hero">
+    <div class="about-hero-grid">
+
+      <div class="about-photo">
+        <img src="Picture.jpg" alt="M. Khan">
+      </div>
+
+      <div class="about-bio">
+        <p class="eyebrow">ABOUT</p>
+        <h1 class="hero-title">Designing with craft, building with code.</h1>
+        <div class="about-paragraphs">
+          <p>I'm a <strong>Product Designer</strong> working <strong>Freelance</strong>, where I <strong>user-centered digital products</strong>. My work focuses on <strong>product strategy, UX architecture, and building intuitive, conversion-focused experiences.</strong>
+          I see myself as a <strong>systems-oriented problem solver.</strong> I hold a <strong>B.Tech(AI/ML)</strong> from <strong>VIT Bhopal.</strong> I've shaped products at <strong>freelance collaborations and independent product builds.</strong></p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+
+      <div class="footer-col footer-left">
+  <a href="#" class="footer-link">
+    <img src="https://cdn.simpleicons.org/figma/888888" width="14" height="14" alt="Figma"> Figma
+  </a>
+  <a href="#" class="footer-link">
+    <img src="https://cdn.simpleicons.org/framer/888888" width="14" height="14" alt="Framer"> Framer
+  </a>
+  <a href="#" class="footer-link">
+  <img src="https://cdn.simpleicons.org/behance/888888" width="14" height="14" alt="Behance"> Behance
+</a>
+  <a href="#" class="footer-link">
+    <img src="https://cdn.simpleicons.org/dribbble/888888" width="14" height="14" alt="Dribbble"> Dribbble
+  </a>
+</div>
+
+      <div class="footer-col footer-center">
+        <h2 class="footer-name">M. Khan</h2>
+      </div>
+
+      <div class="footer-col footer-right">
+  <a href="#" class="footer-link">
+    <img src="https://cdn.simpleicons.org/notion/888888" width="14" height="14" alt="Notion"> Notion
+  </a>
+  <a href="#" class="footer-link">
+    <img src="chatgpt-openai-icon-png-transparent--a1bf6d3746.png" width="14" height="14" alt="ChatGPT"> ChatGPT
+  </a>
+  <a href="#" class="footer-link">
+    <img src="claude.png" width="14" height="14" alt="Claude"> Claude
+  </a>
+  <a href="#" class="footer-link">
+    <img src="https://cdn.simpleicons.org/figma/888888" width="14" height="14" alt="FigJam"> FigJam
+  </a>
+</div>
+
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
